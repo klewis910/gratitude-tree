@@ -65,6 +65,11 @@
     "status": "Approved"
   },
   {
+    "id": 89,
+    "message": "i was outside and i saw someone asking for money so i gave him 5 dollars and the rest of the day i felt good",
+    "status": "Approved"
+  },
+  {
     "id": 90,
     "message": "i went to my favorite cookie spot and when i went to pay for the cookies they said i can have it for free (;",
     "status": "Approved"
@@ -77,6 +82,11 @@
   {
     "id": 92,
     "message": "on the first day of school i saw this kid playing by him self so i ask if he wanted to play and he said yes then we both became friends.",
+    "status": "Approved"
+  },
+  {
+    "id": 93,
+    "message": "A friend help me with my work and that was kind.",
     "status": "Approved"
   }
 ]
